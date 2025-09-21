@@ -1,0 +1,52 @@
+body {
+    margin: 0;
+    text-align: center;
+    background-color: beige;
+}
+
+#reset {
+    background-color: #ff5656;
+    padding: 2px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+}
+
+h1 {
+    font-size: 60px;
+    color: cornflowerblue;
+    font-weight: bold;
+    text-shadow: 1px 1px 10px rgb(251, 157, 27);
+}
+
+.container {
+    background-color: black;
+    width: 500px;
+    margin: auto;
+    display: flex;
+    
+}
+
+td {
+    background-color:rgb(155, 6, 115);
+    width: 163px;
+    height: 150px;
+    font-size: 100px;
+    cursor: pointer;
+    color: #47ffc5;
+    text-shadow: 1px 1px 5px rgb(34, 253, 217);
+    box-shadow: -1px -1px 20px rgb(34, 253, 217);
+}
+
+td:hover {
+    background-color:rgb(174, 14, 132);
+    transition: 0.2s;
+}
+
+
+#output {
+    margin-top: 20px;
+    font-size: 50px;
+    color: #ff5656;
+    text-shadow: 1px 1px 3px red;
+}
